@@ -50,8 +50,8 @@ Follow these steps to get the marketplace running on your machine.
 ### 2. Installation
 Clone the repository and install dependencies:
 ```bash
-git clone <your-repo-url>
-cd toll-marketplace
+git clone https://github.com/methu-ship/toll.git
+cd toll
 npm install
 ```
 
