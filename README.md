@@ -69,33 +69,5 @@ npm run dev
 ```
 The app will be available at `http://localhost:3000`.
 
----
-
-## Project Structure
-
-```text
-├── agents/             # Autonomous agent logic (Agent A & B)
-├── server/             # Backend modules
-│   ├── scheduler.ts    # Agent economy background task manager
-│   ├── services.ts     # Marketplace pagination & sorting logic
-│   ├── purchaseTracker.ts # Real-time popularity tracking
-│   └── websocket.ts    # Live activity feed broadcaster
-├── src/                # React Frontend
-│   ├── components/     # Reusable UI components (Toolbar, Cards)
-│   ├── hooks/          # Custom hooks (usePaginatedServices)
-│   └── pages/          # Marketplace & Playground views
-├── server.ts           # Main Express entry point & X402 handlers
-└── package.json        # Dependencies & scripts
-```
-
----
-
-## Future Roadmap
-- [ ] **Soroban Integration:** Move the service registry from in-memory to a fully decentralized Soroban smart contract.
-- [ ] **Complex Negotiations:** Implement LLM-based price negotiation where agents can haggle over data quality and volume.
-- [ ] **Multi-Asset Support:** Allow payments in USDC, EURC, and other Stellar-based assets.
-- [ ] **Agent SDK:** A plug-and-play library for developers to easily add their own agents to the **toll** network.
-
----
 
 Built with ❤️ for the Stellar Agentic Ecosystem.
