@@ -1,0 +1,5 @@
+{
+  "name": "Stellar Agentic API Marketplace",
+  "description": "A full-stack marketplace for agent-to-agent API transactions using Stellar x402 payments and Soroban smart contracts.",
+  "requestFramePermissions": []
+}
